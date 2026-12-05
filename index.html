@@ -5,9 +5,20 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="Monte um time de IA para cuidar das rotinas da sua empresa. Use suas ferramentas, acompanhe as entregas e decida o que precisa da sua aprovação.">
     <meta name="theme-color" content="#f7f5f0">
+    <link rel="canonical" href="https://cognus.chat/">
     <meta property="og:title" content="Cognus Chat · Agentes de IA que dão conta do trabalho">
     <meta property="og:description" content="Um time de IA que cuida das rotinas e chama você quando precisa de uma decisão.">
     <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:site_name" content="Cognus Chat">
+    <meta property="og:url" content="https://cognus.chat/">
+    <meta property="og:image" content="https://cognus.chat/media/social/cognus-chat-preview.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Cognus Chat. Agentes de IA que dão conta do trabalho. Duas mãos passam uma esfera.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://cognus.chat/media/social/cognus-chat-preview.png">
+    <meta name="twitter:image:alt" content="Cognus Chat. Agentes de IA que dão conta do trabalho. Duas mãos passam uma esfera.">
     <title>Cognus Chat · Agentes de IA que dão conta do trabalho</title>
     <link rel="icon" type="image/png" href="brand/app-icon.png">
     <link rel="preload" href="fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
@@ -17,6 +28,46 @@
     <script src="demo.js" defer></script>
     <script src="story.js" defer></script>
     <script type="module" src="showcase.js"></script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://cognus.chat/#cognus",
+            "name": "Cognus",
+            "url": "https://cogn.us/pt"
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://cognus.chat/#site",
+            "name": "Cognus Chat",
+            "url": "https://cognus.chat/",
+            "inLanguage": "pt-BR",
+            "publisher": { "@id": "https://cognus.chat/#cognus" }
+          },
+          {
+            "@type": "SoftwareApplication",
+            "@id": "https://cognus.chat/#software",
+            "name": "Cognus Chat",
+            "url": "https://cognus.chat/produto/",
+            "applicationCategory": "BusinessApplication",
+            "description": "Plataforma de agentes de IA para executar tarefas e rotinas com as ferramentas da empresa e pedir aprovação quando necessário.",
+            "publisher": { "@id": "https://cognus.chat/#cognus" }
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://cognus.chat/#pagina",
+            "url": "https://cognus.chat/",
+            "name": "Cognus Chat · Agentes de IA que dão conta do trabalho",
+            "inLanguage": "pt-BR",
+            "isPartOf": { "@id": "https://cognus.chat/#site" },
+            "mainEntity": { "@id": "https://cognus.chat/#software" }
+          }
+        ]
+      }
+    </script>
+    <link rel="stylesheet" href="guides.css">
   </head>
   <body>
     <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
@@ -105,7 +156,8 @@
       <section id="como-funciona" class="process wrap" aria-labelledby="process-title">
         <div class="section-heading">
           <h2 id="process-title">Cada agente tem um trabalho.</h2>
-          <p>Comece por uma tarefa que se repete na sua empresa. Dê ao agente acesso às ferramentas de que ele precisa e acompanhe o que ele entrega.</p>
+          <p>O Cognus Chat é uma plataforma de agentes de IA para executar tarefas e rotinas com as ferramentas da empresa e pedir aprovação quando necessário.</p>
+          <a class="text-link resource-link" href="produto/">Conheça os recursos do Cognus Chat</a>
         </div>
         <div class="process-grid">
           <article>
@@ -164,6 +216,7 @@
         <div class="section-heading">
           <h2 id="deployment-title">Rode onde faz sentido para sua empresa.</h2>
           <p>Escolha entre deixar a operação da plataforma com a Cognus ou instalar em um ambiente administrado pela sua equipe.</p>
+          <a class="text-link resource-link" href="implantacao/">Compare as opções de implantação</a>
         </div>
         <div class="deployment-grid">
           <article class="deployment-card">
@@ -183,7 +236,7 @@
         <a class="brand" href="./">
           Cognus <span>Chat</span>
         </a>
-        <p>Um produto da Cognus.</p>
+        <p>Um produto da <a class="text-link" href="https://cogn.us/pt">Cognus</a>.</p>
         <a class="text-link" href="https://wa.me/551152950292?text=Ol%C3%A1!%20Gostaria%20de%20uma%20demonstra%C3%A7%C3%A3o%20do%20Cognus%20Chat." target="_blank" rel="noopener">Pedir uma demonstração</a>
       </div>
     </footer>
