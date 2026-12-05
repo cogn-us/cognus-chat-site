@@ -65,7 +65,7 @@ function mountStory(host, instance) {
         <div class="cc-story-deck">
           <article class="cc-story-scene" id="${id}-scene-0" data-scene="0" aria-labelledby="${id}-heading-0">
             <div class="cc-story-scene-header">
-              <div><span class="cc-story-tool">Compras</span><h3 id="${id}-heading-0" tabindex="-1">Cotação de 1.000 caixas kraft</h3></div>
+              <div><span class="cc-story-tool">Compras</span><h2 id="${id}-heading-0" tabindex="-1">Cotação de 1.000 caixas kraft</h2></div>
             </div>
             <div class="cc-story-call-grid">
               <div class="cc-story-call">
@@ -75,7 +75,7 @@ function mountStory(host, instance) {
                 <div class="cc-story-wave" aria-hidden="true">${'<i class="cc-story-wave-bar"></i>'.repeat(25)}</div>
               </div>
               <div class="cc-story-transcript">
-                <h4>Transcrição da ligação</h4>
+                <h3>Transcrição da ligação</h3>
                 <div class="cc-story-line" data-call-line data-speaker="lia" data-active="true">
                   <small>Lia</small><p>Oi! Preciso de 1.000 caixas kraft de 30 por 20, com entrega até sexta. Qual fica o valor com frete?</p>
                 </div>
@@ -91,7 +91,7 @@ function mountStory(host, instance) {
 
           <article class="cc-story-scene" id="${id}-scene-1" data-scene="1" aria-labelledby="${id}-heading-1" aria-hidden="true" inert>
             <div class="cc-story-scene-header">
-              <div><span class="cc-story-tool">1.000 caixas kraft · frete incluso</span><h3 id="${id}-heading-1" tabindex="-1">Três orçamentos recebidos</h3></div>
+              <div><span class="cc-story-tool">1.000 caixas kraft · frete incluso</span><h2 id="${id}-heading-1" tabindex="-1">Três orçamentos recebidos</h2></div>
             </div>
             <div class="cc-story-quotes">
               <fieldset class="cc-story-quote-list">
@@ -110,7 +110,7 @@ function mountStory(host, instance) {
 
           <article class="cc-story-scene" id="${id}-scene-2" data-scene="2" aria-labelledby="${id}-heading-2" aria-hidden="true" inert>
             <div class="cc-story-scene-header">
-              <div><span class="cc-story-tool">Compras</span><h3 id="${id}-heading-2" tabindex="-1">Você aprovou o orçamento</h3></div>
+              <div><span class="cc-story-tool">Compras</span><h2 id="${id}-heading-2" tabindex="-1">Você aprovou o orçamento</h2></div>
             </div>
             <div class="cc-story-receipt">
               <span class="cc-story-receipt-icon" aria-hidden="true">✓</span>
@@ -228,7 +228,7 @@ function mountStory(host, instance) {
     });
     if (index === 0) updateCall();
     updatePlay();
-    if (focus) panels[index].querySelector("h3").focus({ preventScroll: true });
+    if (focus) panels[index].querySelector("h2").focus({ preventScroll: true });
   }
 
   function tick(timestamp) {
